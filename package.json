@@ -7,7 +7,8 @@
     "build": "tsc",
     "dev:rag": "tsx watch src/mock-rag-server/server.ts",
     "simulate": "tsx src/voice-agent/simulate-turn.ts",
-    "test:scenarios": "tsx src/tests/run-scenarios.ts"
+    "test:scenarios": "tsx src/tests/run-scenarios.ts",
+    "test:unit": "tsx src/tests/adaptive-budget.test.ts"
   },
   "dependencies": {
     "express": "^5.1.0"
