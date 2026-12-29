@@ -1,0 +1,21 @@
+{
+  "name": "resilient-voice-agent-rag-layer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Engineering interview starter: Resilient Voice Agent & RAG Layer",
+  "scripts": {
+    "build": "tsc",
+    "dev:rag": "tsx watch src/mock-rag-server/server.ts",
+    "simulate": "tsx src/voice-agent/simulate-turn.ts",
+    "test:scenarios": "tsx src/tests/run-scenarios.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
